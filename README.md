@@ -15,9 +15,12 @@
 
 ### `$ whoami`
 
-Full-stack engineer turned cloud infrastructure builder. I architect and ship production-grade platforms on AWS — from the Terraform that provisions the network, to the ArgoCD that delivers the containers, to the Grafana dashboards that watch it all run.
+Full-stack engineer turned DevOps & Cloud Engineer.
 
-Currently building a complete GitOps platform on AWS EKS as a portfolio flagship.  
+Currently building a complete GitOps platform on AWS EKS as a portfolio flagship: Terraform provisions the infrastructure, GitHub Actions ships the containers, ArgoCD delivers them, and Prometheus + Grafana watch it all run.
+
+Systems depth: 120hrs of enterprise Linux (ProLUG LAC) — I know what's happening below the container layer.
+
 Background: 4+ years of full-stack development (Laravel · React) that makes me dangerous — I understand the apps I'm deploying.
 
 ---
@@ -123,8 +126,9 @@ background:
 🎓  Cairo University   B.Sc. Software Engineering · GPA 3.68/4.0 · Ranked 9th   (2021–2026)
 🌍  Temple University  Cloud Native Technologies · Philadelphia, PA               (2024)
 🏆  USAID Scholar      Academic & extracurricular excellence                      (2021–2025)
-📜  ProLUG PCAE        Enterprise Linux & Automation Engineering (~120 hrs)
-     └─ Ansible · Kubernetes (K3s) · Linux hardening · CI/CD pipelines · Patch management
+📜  ProLUG LAC         Enterprise Linux Administration (~120 hrs)
+     └─ LVM/RAID · systemd · bash scripting · Docker · K3s · system hardening
+        Ansible · Prometheus/Grafana/Loki monitoring · incident response
 🏅  ISTQB              Foundation Level
 ```
 
