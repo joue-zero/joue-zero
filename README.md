@@ -42,12 +42,17 @@ My personal projects below are where I explore the same ideas in the open.
 
 ## Featured work
 
-| Project | What it proves |
-|---|---|
-| **[ProdBreak](https://github.com/joue-zero/ProdBreak)** | 12 hands-on incident labs (47 failure scenarios) on Killercoda: Kubernetes outages plus a ground-up Linux, networking, HTTP and proxy track (502/503/504/500, containers, zero-downtime deploys, log analysis). Every lab is replay-tested so it starts broken and is provably solvable. Shows troubleshooting depth. |
-| **[gitops-platform](https://github.com/joue-zero/gitops-platform)** | End-to-end AWS platform: modular Terraform, three-tier VPC, EKS with a hardened Helm chart, Argo CD GitOps (release = a commit, rollback = `git revert`), OIDC-authenticated GitHub Actions with three least-privilege roles (no stored keys), Ansible deploys through a bastion. Four architecture diagrams and a design-decisions doc in the repo. Observability and scanning in progress. |
-| **[Automated-VPS-deployment-pipeline](https://github.com/joue-zero/Automated-VPS-deployment-pipeline)** | Push-to-deploy pipeline with health-check rollback, Apache and Cloudflare Full (Strict) TLS, firewall locked to Cloudflare. Live at api.nagar.fun. |
-| **[cloud-native-patient-management-system](https://github.com/joue-zero/cloud-native-patient-management-system)** | Java 21 / Spring Boot microservices: Kafka, gRPC, Redis, JWT gateway, circuit breakers, Prometheus, AWS CDK on LocalStack. |
+- **[ProdBreak](https://github.com/joue-zero/ProdBreak)**  
+  12 hands-on incident labs (47 failure scenarios) on Killercoda: Kubernetes outages plus a ground-up Linux, networking, HTTP and proxy track (502/503/504/500, containers, zero-downtime deploys, log analysis). Every lab is replay-tested so it starts broken and is provably solvable. Shows troubleshooting depth.
+
+- **[gitops-platform](https://github.com/joue-zero/gitops-platform)**  
+  End-to-end AWS platform: modular Terraform, three-tier VPC, EKS with a hardened Helm chart, Argo CD GitOps (release = a commit, rollback = `git revert`), OIDC-authenticated GitHub Actions with three least-privilege roles (no stored keys), Ansible deploys through a bastion. Four architecture diagrams and a design-decisions doc in the repo. Observability and scanning in progress.
+
+- **[Automated-VPS-deployment-pipeline](https://github.com/joue-zero/Automated-VPS-deployment-pipeline)**  
+  Push-to-deploy pipeline with health-check rollback, Apache and Cloudflare Full (Strict) TLS, firewall locked to Cloudflare. Live at api.nagar.fun.
+
+- **[cloud-native-patient-management-system](https://github.com/joue-zero/cloud-native-patient-management-system)**  
+  Java 21 / Spring Boot microservices: Kafka, gRPC, Redis, JWT gateway, circuit breakers, Prometheus, AWS CDK on LocalStack.
 
 <details open>
 <summary><b>gitops-platform architecture</b></summary>
