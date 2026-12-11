@@ -15,11 +15,26 @@ I build infrastructure the way production teams do: in code, automated, observab
 
 ## About
 
-DevOps Engineer at Incorta, previously a full-stack engineer. Four years of Laravel and React work means I understand the apps I deploy. 120 hours of enterprise Linux (ProLUG) means I know what is happening below the container layer.
+I build cloud infrastructure that is automated, observable and reproducible. I came to DevOps from software engineering (four years of Laravel and React), so I design platforms around the developers who use them. When something breaks I look for the cause, not the workaround. I practise that on real incident scenarios in [ProdBreak](https://github.com/joue-zero/ProdBreak) and on algorithmic problems on Codeforces.
 
-B.Sc. Software Engineering, Cairo University (GPA 3.68/4.0, ranked 9th) · Cloud Native Technologies, Temple University (2024) · ISTQB Foundation.
+## Education and credentials
 
----
+| | |
+|---|---|
+| **Egypt** | **B.Sc. Software Engineering**, Faculty of Computers and Artificial Intelligence, Cairo University. GPA 3.68 / 4.0, **ranked 9th** in the major |
+| **USA** | **Semester abroad at Temple University** (Pennsylvania) as a **USAID Scholars** scholarship recipient. Studied cloud architecture, cloud native technologies, and how processors and low-level programming work |
+| **Certified** | **ISTQB** Foundation Level |
+| **Training** | **[ProLUG](https://professionallinuxusersgroup.github.io/course-books)** (Professional Linux Users Group), 120 hours of enterprise Linux administration, lab-based |
+| **Preparing for** | **CKA** (Certified Kubernetes Administrator) and **AWS Solutions Architect Associate** |
+
+## Problem solving
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/._JO_.)
+![Max rating](https://img.shields.io/badge/max_rating-1424-1F8ACB?style=for-the-badge)
+![Problems solved](https://img.shields.io/badge/problems_solved-744-2EA043?style=for-the-badge)
+![Rated contests](https://img.shields.io/badge/rated_contests-49-8957E5?style=for-the-badge)
+
+Competitive programming keeps my algorithms, data structures and debugging sharp under time pressure. Profile: [`._JO_.`](https://codeforces.com/profile/._JO_.) on Codeforces.
 
 ## Experience
 
