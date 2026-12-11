@@ -31,7 +31,7 @@ I build cloud infrastructure that is automated, observable and reproducible. I c
 
 [![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/._JO_.)
 ![Max rating](https://img.shields.io/badge/max_rating-1424-1F8ACB?style=for-the-badge)
-![Problems solved](https://img.shields.io/badge/problems_solved-744-2EA043?style=for-the-badge)
+![Problems solved](https://img.shields.io/badge/problems_solved-1152-2EA043?style=for-the-badge)
 ![Rated contests](https://img.shields.io/badge/rated_contests-49-8957E5?style=for-the-badge)
 
 Competitive programming keeps my algorithms, data structures and debugging sharp under time pressure. Profile: [`._JO_.`](https://codeforces.com/profile/._JO_.) on Codeforces.
