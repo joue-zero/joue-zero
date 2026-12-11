@@ -13,11 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release/v0.0.9
+      - uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Africa/Cairo
       - name: Commit generated cards
         run: |
           git config user.name "github-actions[bot]"
